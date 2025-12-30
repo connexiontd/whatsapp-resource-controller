@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Resource Controller</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <span class="logo-icon">⚡</span>
+        <h1>WA Controller</h1>
+      </div>
+      <div class="status-badge" id="statusBadge">
+        <span class="status-dot"></span>
+        <span class="status-text">Activo</span>
+      </div>
+    </header>
+
+    <div class="stats" id="stats">
+      <div class="stat-item">
+        <span class="stat-value" id="tabCount">0</span>
+        <span class="stat-label">Tabs WA</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value" id="hibernatedCount">0</span>
+        <span class="stat-label">Hibernados</span>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="control-item">
+        <div class="control-info">
+          <span class="control-icon">🔋</span>
+          <div class="control-text">
+            <span class="control-title">Hibernación</span>
+            <span class="control-desc">Suspender tabs inactivos</span>
+          </div>
+        </div>
+        <label class="toggle">
+          <input type="checkbox" id="hibernationEnabled" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="control-item">
+        <div class="control-info">
+          <span class="control-icon">🎬</span>
+          <div class="control-text">
+            <span class="control-title">Bloquear Animaciones</span>
+            <span class="control-desc">Detener GIFs y stickers</span>
+          </div>
+        </div>
+        <label class="toggle">
+          <input type="checkbox" id="blockAnimations" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="control-item">
+        <div class="control-info">
+          <span class="control-icon">📷</span>
+          <div class="control-text">
+            <span class="control-title">Lazy Loading</span>
+            <span class="control-desc">Carga diferida de imágenes</span>
+          </div>
+        </div>
+        <label class="toggle">
+          <input type="checkbox" id="lazyLoading" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="control-item">
+        <div class="control-info">
+          <span class="control-icon">😴</span>
+          <div class="control-text">
+            <span class="control-title">Auto-Sleep</span>
+            <span class="control-desc">Modo bajo consumo en inactividad</span>
+          </div>
+        </div>
+        <label class="toggle">
+          <input type="checkbox" id="autoSleep" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="control-item">
+        <div class="control-info">
+          <span class="control-icon">🌙</span>
+          <div class="control-text">
+            <span class="control-title">Oscurecer al dormir</span>
+            <span class="control-desc">Overlay oscuro en modo sleep</span>
+          </div>
+        </div>
+        <label class="toggle">
+          <input type="checkbox" id="darkModeOnSleep" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+
+    <footer>
+      <span>Ahorra batería y recursos 🌱</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
